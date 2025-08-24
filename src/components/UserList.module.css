@@ -1,0 +1,12 @@
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+
+.item {
+  padding: 8px 12px;
+  background-color: #eaff75;
+  margin-bottom: 4px;
+  border-radius: 4px;
+}
